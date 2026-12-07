@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YelpCamp, A camping app where users can create campgrounds</title>
+    <link rel="canonical" href="https://yelpcampground.vercel.app">
+    <meta name="msvalidate.01" content="D4FB55DD24263B6B0402F782A8082D7E" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+    <meta name="description" content="YelpCamp, a camping app where users can create, edit, and review campgrounds with photos and maps.">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <link rel="stylesheet" href="/stylesheets/home.css">
+</head>
+
+<body class="d-flex text-center text-white bg-dark">
+    <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
+        <header class="mb-auto">
+            <div>
+                <h3 class="float-md-left mb-0">YelpCamp</h3>
+                <nav class="nav nav-masthead justify-content-center float-md-right">
+                    <a class="nav-link active" aria-current="page" href="/">Home</a>
+                    <a class="nav-link" href="/about">About</a>
+                    <a class="nav-link" href="/campgrounds">Campgrounds</a>
+                    <% if(!currentUser) { %>
+                    <a class="nav-link" href="/login">Login</a>
+                    <a class="nav-link" href="/register">Register</a>
+                    <% } else { %>
+                    <a class="nav-link" href="/logout">Logout</a>
+                    <% } %>
+                </nav>
+            </div>
+        </header>
+        <main class="px-3">
+            <h1 class="find-next">FIND YOUR NEXT ADVENTURE!</h1>
+            <h2>Explore our many campgrounds</h2>
+            <p class="lead">Discover stunning campgrounds, read reviews and share places to stay in the wild and beyond.</p>
+<div class="d-flex justify-content-center align-items-center">
+  <a href="/campgrounds" class="btn btn-lg btn-secondary font-weight-bold border-white bg-white btn-view">View Campgrounds</a>
+  <a href="/campgrounds/new" class="btn btn-lg font-weight-bold bg-transparent btn-view d-inline-flex align-items-center new-btn">➕︎ New Campground</a>
+</div>
+
+
+
+
+
+                <hr>
+                <p>YelpCamp is a camping app where users can create campgrounds, delete, edit and leave reviews.</p>
+                            <a href="/about" class="btn btn-lg btn-secondary font-weight-bold border-white bg-white btn-view btn-about">About</a>
+        </main>
+
+        <footer class="mt-auto text-white-50">
+            <p>&copy; 2020 </p>
+        </footer>
+
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+            <script src="/javascripts/speed-insights.js"></script>
+    <script src="/javascripts/analytics.js"></script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+
+</html>

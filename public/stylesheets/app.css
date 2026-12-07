@@ -1,0 +1,38 @@
+#cluster-map {
+    width: 100%;
+    height: 500px;
+}
+
+#map {
+    width: 100%;
+    height: 300px;
+}
+
+
+
+div.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+li.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode {
+    background-color: black;
+    color: #ffffff;
+}
+
+.map {
+    color: black;
+}
+
+.cluster-map {
+    color: black;
+}
+
+.yelplogo {
+    padding-right: 2rem;
+}

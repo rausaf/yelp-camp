@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://yelpcampground.vercel.app/</loc>
+       <lastmod>2026-12-06T10:12:13+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://yelpcampground.vercel.app/about</loc>
+       <lastmod>2026-12-06T10:12:13+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://yelpcampground.vercel.app/campgrounds</loc>
+       <lastmod>2026-12-06T10:12:13+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://yelpcampground.vercel.app/login</loc>
+       <lastmod>2026-12-06T10:12:13+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://yelpcampground.vercel.app/register</loc>
+       <lastmod>2026-12-06T10:12:13+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://yelpcampground.vercel.app/campgrounds/6b142beb42b93ea1d8569f1a</loc>
+       <lastmod>2026-12-06T10:12:13+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+</urlset>
